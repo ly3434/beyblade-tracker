@@ -454,20 +454,20 @@
     "price": "RM52.90",
     "available": true
   },
+  "https://www.toysrus.com.my/pre-order-beyblade-x-bx-55-random-booster-vol.12--expected-january-2027-791108510.html": {
+    "name": "(Pre-Order) Beyblade X BX-55 Random Booster Vol.12  (Expected January 2027)",
+    "price": "RM52.90",
+    "available": true
+  },
   "https://www.toysrus.com.my/beyblade-x-cx-20-customize-set-c-791103647.html": {
     "name": "Beyblade X CX-20 Customize Set C",
     "price": "RM174.90",
     "available": true
   },
-  "https://www.toysrus.com.my/pre-order-beyblade-x-bx-55-random-booster-vol.12--expected-january-2027-791108510.html": {
-    "name": "(Pre-Order) Beyblade X BX-55 Random Booster Vol.12  (Expected January 2027)",
-    "price": "RM52.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/pre-order-beyblade-x-ux-22-vanishlucifer-ww-expected-january-2027-791108509.html": {
     "name": "(Pre-Order) Beyblade X UX-22 Vanishlucifer WW (Expected January 2027)",
     "price": "RM79.90",
-    "available": false
+    "available": true
   },
   "https://www.toysrus.com.my/beyblade-x-bx-53-all-in-one-set-10174182.html": {
     "name": "Beyblade X BX-53 All-in-one set",
