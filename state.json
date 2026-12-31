@@ -39,11 +39,6 @@
     "price": "RM309.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-cx-18-random-booster%3A-brachiow-whip-select-10151491.html": {
-    "name": "Beyblade X CX-18 Random Booster: Brachiow Whip Select",
-    "price": "RM52.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beyblade-x-bx-46-stadium-set-10112963.html": {
     "name": "Beyblade X BX-46 Stadium Set",
     "price": "RM399.90",
@@ -477,6 +472,11 @@
   "https://www.toysrus.com.my/beyblade-x-ux-21-hellsnether-deck-set-10162951.html": {
     "name": "Beyblade X UX-21 Hellsnether Deck Set",
     "price": "RM129.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-cx-18-random-booster%3A-brachiow-whip-select-10151491.html": {
+    "name": "Beyblade X CX-18 Random Booster: Brachiow Whip Select",
+    "price": "RM52.90",
     "available": false
   },
   "https://www.toysrus.com.my/beybladex-bx-52-starter-lusterdragoon-6-60lc-10174181.html": {
