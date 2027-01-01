@@ -29,11 +29,6 @@
     "price": "RM54.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-ux-01-starter-dran-buster-10026912.html": {
-    "name": "Beyblade X Ux-01 Starter Dran Buster",
-    "price": "RM79.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beyblade-x-bx-37-beystadium-10067501.html": {
     "name": "Beyblade X BX-37 Beystadium",
     "price": "RM399.90",
@@ -42,16 +37,6 @@
   "https://www.toysrus.com.my/beyblade-x-cx-07-starter-10098503.html": {
     "name": "Beyblade X Cx-07 Starter",
     "price": "RM89.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-x-cx-11-emperor-mite-deck-set-10118778.html": {
-    "name": "Beyblade X Cx-11 Emperor Mite Deck Set",
-    "price": "RM129.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-x-bx-41-rubber-custom-grip-10078291.html": {
-    "name": "Beyblade X BX-41 Rubber Custom Grip",
-    "price": "RM44.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-x-bx-00-starter-storm-spriggan-2-70m-10138211.html": {
@@ -67,11 +52,6 @@
   "https://www.toysrus.com.my/beyblade-ux-00-bey-kick-off-set-fc-barcelona-version-10072865.html": {
     "name": "Beyblade UX-00 Bey Kick Off Set Fc Barcelona Version",
     "price": "RM309.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-x-ux-17-starter-meteor-dragoon-3-70j-10125375.html": {
-    "name": "Beyblade X Ux-17 Starter Meteor Dragoon 3-70J",
-    "price": "RM89.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-x-bx-00-booster-dragoon-storm-4-60ra-10125377.html": {
@@ -129,11 +109,6 @@
     "price": "RM129.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-ux-11-starter-impact-drake-9-60lr-10067985.html": {
-    "name": "Beyblade X UX-11 Starter Impact Drake 9-60LR",
-    "price": "RM94.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beyblade-x-ux-03-booster-wizard-rod-5-70db-10026914.html": {
     "name": "Beyblade X Ux-03 Booster Wizard Rod 5-70Db",
     "price": "RM52.90",
@@ -144,11 +119,6 @@
     "price": "RM52.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-cx-16-start-dash-set-c-10138215.html": {
-    "name": "Beyblade X Cx-16 Start Dash Set C",
-    "price": "RM299.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beyblade-x-bx-36-random-booster-whale-wave-select---assorted-10050777.html": {
     "name": "Beyblade X Bx-36 Random Booster Whale Wave Select - Assorted",
     "price": "RM54.90",
@@ -157,11 +127,6 @@
   "https://www.toysrus.com.my/beyblade-x-cx-10-booster-wolf-hunt-f0-60db-10118777.html": {
     "name": "Beyblade X Cx-10 Booster Wolf Hunt F0-60Db",
     "price": "RM52.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beybladex-cx-13-starter-ba-10138212.html": {
-    "name": "Beybladex Cx-13 Starter BA",
-    "price": "RM85.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-x-bx-40-winder-launcher-l-10078294.html": {
@@ -189,16 +154,6 @@
     "price": "RM109.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-cx-01-starter-a-drbr-10078295.html": {
-    "name": "Beyblade X CX-01 Starter A DRBR",
-    "price": "RM85.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-x-cx-15-booster-ragnarage-fe4-55y-10138214.html": {
-    "name": "Beyblade X Cx-15 Booster Ragnarage Fe4-55Y",
-    "price": "RM52.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beybladex-cx-14-starter-kn-10138213.html": {
     "name": "Beybladex Cx-14 Starter KN",
     "price": "RM85.90",
@@ -214,19 +169,9 @@
     "price": "RM299.90",
     "available": false
   },
-  "https://www.toysrus.com.my/beyblade-x-ux-08-starter-silver-wolf-3-80fb-10057321.html": {
-    "name": "Beyblade X Ux-08 Starter Silver Wolf 3-80fb",
-    "price": "RM76.90",
-    "available": false
-  },
   "https://www.toysrus.com.my/beyblade-bx-01-starter-dran-sw-10007158.html": {
     "name": "BEYBLADE BX-01 STARTER DRAN SW",
     "price": "RM79.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/takara-tomy-beyblade-x-bx-34-starter-cobalt-dragoon-10039171.html": {
-    "name": "Takara Tomy Beyblade X BX-34 Starter Cobalt Dragoon",
-    "price": "RM89.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-bx-23-starter-phoenix-10016234.html": {
@@ -282,11 +227,6 @@
   "https://www.toysrus.com.my/beyblade-x-cx-12-booster-phoenix-flare-z9-80ww-10130572.html": {
     "name": "Beyblade X Cx-12 Booster Phoenix Flare Z9-80Ww",
     "price": "RM52.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-x-ux-10-customized-set-u-10060096.html": {
-    "name": "Beyblade X Ux-10 Customized Set U",
-    "price": "RM174.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-ux-06-booster-leon-crest-7-60gn-10043362.html": {
@@ -357,11 +297,6 @@
   "https://www.toysrus.com.my/beyblade-x-cx-09-starter-soec-10098508.html": {
     "name": "Beyblade X CX-09 Starter Soec",
     "price": "RM89.90",
-    "available": false
-  },
-  "https://www.toysrus.com.my/beyblade-bx-15-starter-leoncla-10008059.html": {
-    "name": "BEYBLADE BX-15 STARTER LEONCLA",
-    "price": "RM76.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-bx-18-string-launcher-10008062.html": {
@@ -464,9 +399,69 @@
     "price": "RM219.90",
     "available": false
   },
+  "https://www.toysrus.com.my/beyblade-x-ux-01-starter-dran-buster-10026912.html": {
+    "name": "Beyblade X Ux-01 Starter Dran Buster",
+    "price": "RM79.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-cx-11-emperor-mite-deck-set-10118778.html": {
+    "name": "Beyblade X Cx-11 Emperor Mite Deck Set",
+    "price": "RM129.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-bx-41-rubber-custom-grip-10078291.html": {
+    "name": "Beyblade X BX-41 Rubber Custom Grip",
+    "price": "RM44.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-ux-17-starter-meteor-dragoon-3-70j-10125375.html": {
+    "name": "Beyblade X Ux-17 Starter Meteor Dragoon 3-70J",
+    "price": "RM89.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-ux-11-starter-impact-drake-9-60lr-10067985.html": {
+    "name": "Beyblade X UX-11 Starter Impact Drake 9-60LR",
+    "price": "RM94.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-cx-16-start-dash-set-c-10138215.html": {
+    "name": "Beyblade X Cx-16 Start Dash Set C",
+    "price": "RM299.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beybladex-cx-13-starter-ba-10138212.html": {
+    "name": "Beybladex Cx-13 Starter BA",
+    "price": "RM85.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-cx-01-starter-a-drbr-10078295.html": {
+    "name": "Beyblade X CX-01 Starter A DRBR",
+    "price": "RM85.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-cx-15-booster-ragnarage-fe4-55y-10138214.html": {
+    "name": "Beyblade X Cx-15 Booster Ragnarage Fe4-55Y",
+    "price": "RM52.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-ux-08-starter-silver-wolf-3-80fb-10057321.html": {
+    "name": "Beyblade X Ux-08 Starter Silver Wolf 3-80fb",
+    "price": "RM76.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/takara-tomy-beyblade-x-bx-34-starter-cobalt-dragoon-10039171.html": {
+    "name": "Takara Tomy Beyblade X BX-34 Starter Cobalt Dragoon",
+    "price": "RM89.90",
+    "available": false
+  },
   "https://www.toysrus.com.my/beybladex-bx-52-starter-lusterdragoon-6-60lc-10174181.html": {
     "name": "BeybladeX BX-52 STARTER LusterDragoon 6-60LC",
     "price": "RM75.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-x-ux-10-customized-set-u-10060096.html": {
+    "name": "Beyblade X Ux-10 Customized Set U",
+    "price": "RM174.90",
     "available": false
   },
   "https://www.toysrus.com.my/beyblade-x-bx-00-starter-storm-pegasus-3-70ra-10156291.html": {
@@ -487,6 +482,11 @@
   "https://www.toysrus.com.my/beyblade-x-bx-51-string-launcher-black-x-green-10151490.html": {
     "name": "Beyblade X BX-51 String Launcher Black x Green",
     "price": "RM44.90",
+    "available": false
+  },
+  "https://www.toysrus.com.my/beyblade-bx-15-starter-leoncla-10008059.html": {
+    "name": "BEYBLADE BX-15 STARTER LEONCLA",
+    "price": "RM76.90",
     "available": false
   }
 }
